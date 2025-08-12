@@ -1,0 +1,58 @@
+//Declarar las constantes con MAYUSCULAS y las variables con minusculas para distinguirlas. Tambien se tienen que declarar fuera de la funcion
+//constantes implícitas
+const val PI = 3.1416
+const val DIAS_SEMANA = 7
+const val MENSAJE_BIENVENIDA = "Bienvendios"
+const val MAXIMO_INTENTOS = 3
+const val FACTOR_CONVERSION = 2.54
+
+//constantes explícitas
+const val CODIGO_ERROR: Int = 404
+const val NOMBRE_APP: String = "Aplicacion"
+const val GRAVEDAD: Double = 9.81
+const val HABILITADO: Boolean = true //los boleanos solo pueden estar en dos estados falso o verdadero
+const val SEPARADOR: Char = '|'
+
+fun main() {
+    //variables implícitas
+    var edad = 25
+    var nombre = "Carlos"
+    var altura = 1.80
+    var esEstudiante = true
+    var calificacion = 9.5
+    
+    //Variables explícitas
+    var contador: Int = 1
+    var mensaje: String = "Hola Mundo"
+    var precio: Double = 99.99
+    var activo: Boolean = false
+    var letra: Char = 'A'
+    
+    println("--- Variables Implícitas ---")
+    println("Edad: $edad (Int)")
+    println("Nombre: $nombre (String)")
+    println("Altura: $altura (Double)")
+    println("Es estudiante: $esEstudiante (Boolean)")
+    println("Calificación: $calificacion (Double)")
+    
+    println("\n--- Variables Explícitas ---")
+    println("Contador: $contador (Int)")
+    println("Mensaje: $mensaje (String)")
+    println("Precio: $precio (Double)")
+    println("Activo: $activo (Boolean)")
+    println("Letra: $letra (Char)")
+    
+    println("\n--- Constantes Implícitas ---")
+    println("PI: $PI (double)")
+    println("Días de la semana: $DIAS_SEMANA (Int)")
+    println("Mensaje: $MENSAJE_BIENVENIDA (String)")
+    println("Máximo intentos: $MAXIMO_INTENTOS (Int)")
+    println("Factor conversión: $FACTOR_CONVERSION (Double)")
+    
+    println("\n--- Constantes Explícitas ---")
+    println("Código error: $CODIGO_ERROR (Int)")
+    println("Nombre app: $NOMBRE_APP (string)")
+    println("Gravedad: $GRAVEDAD (Double)")
+    println("Habilitado: $HABILITADO (Boolean)")
+    println("Separador: $SEPARADOR (Char)")
+    }
